@@ -27,7 +27,3 @@ def config_path() -> Path:
 
 def default_download_dir() -> Path:
     return Path.home() / "Pictures" / "BingWallpapers"
-
-
-def icon_cache_path() -> Path:
-    return app_data_dir() / "icon.png"
